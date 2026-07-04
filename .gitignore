@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+output/*.md
+!output/.gitkeep
+*.egg-info/
+dist/
+build/
+.cursor/
+.vscode/
+.idea/

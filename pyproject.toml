@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "turma-ai"
+version = "0.1.0"
+description = "Your local AI software engineering department."
+readme = "README.md"
+authors = [
+    { name = "Mark Alvin Cadangin" }
+]
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "crewai>=0.86.0",
+    "crewai-tools>=0.17.0",
+    "duckduckgo-search>=6.1.7",
+    "python-dotenv>=1.0.1",
+    "mcp>=1.26.0"
+]
+requires-python = ">=3.10"
+
+[project.urls]
+"Homepage" = "https://github.com/markalvincadangin/turma"
+"Bug Tracker" = "https://github.com/markalvincadangin/turma/issues"
+
+[project.scripts]
+turma = "src.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

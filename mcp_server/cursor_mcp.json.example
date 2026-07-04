@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "turma": {
+      "command": "/home/markc/projects/ai/turma/venv/bin/python3",
+      "args": [
+        "/home/markc/projects/ai/turma/mcp_server/server.py"
+      ]
+    }
+  }
+}

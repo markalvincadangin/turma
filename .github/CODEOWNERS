@@ -1,0 +1,5 @@
+# .github/CODEOWNERS
+/backend/        @backend-dev
+/frontend/       @frontend-dev
+/iot-firmware/   @firmware-dev
+/docs/           @tech-writer
